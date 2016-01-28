@@ -23,7 +23,7 @@
 
 **Naming**
 * Do not use Hungarian notation (append prefix with type of variable, example: strName)
-* Do use under_score for member variables with initial underscore ( _a_member_variable )
+* Do use under_score for member variables with initial underscore if is private ( _a_member_variable )
 * Do use under_score for parameters and local variables
 * Do use PascalCasing for function, enums, event, and class names without underscore
 * Do prefix interfaces names with "I"
