@@ -4,3 +4,5 @@ Conventions to follow: [Conventions](https://github.com/MaturuturuStudio/Drop/wi
 
 Particle system;
 http://catlikecoding.com/unity/tutorials/graphs/
+
+2D game tutorial: https://www.youtube.com/watch?v=cL9iHR1JxcE&index=1&list=PLt_Y3Hw1v3QSFdh-evJbfkxCK_bjUD37n&ab_channel=3DBuzz
