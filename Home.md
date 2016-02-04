@@ -1,6 +1,7 @@
 Welcome to the Drop wiki!
 
 Conventions to follow: [Conventions](https://github.com/MaturuturuStudio/Drop/wiki/Conventions)
+Conventions of Unity: [Unity](http://wiki.unity3d.com/index.php/Csharp_Coding_Guidelines)
 
 Particle system;
 http://catlikecoding.com/unity/tutorials/graphs/
