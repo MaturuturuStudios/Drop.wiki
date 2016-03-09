@@ -6,4 +6,4 @@ http://maoridictionary.co.nz/search?idiom=&phrase=&proverb=&loan=&histLoanWords=
 General Information about the language and where it is speaked:
 https://es.wikipedia.org/wiki/Idioma_maorí
 
-![Maori Dance](http://postimg.org/image/a2erl6zlz/)
+![Maori Dance](http://www.clarin.com/todoviajes/Nueva-Zelanda-Kapa-Haka-Viajes_CLAIMA20150609_0173_28.jpg)
