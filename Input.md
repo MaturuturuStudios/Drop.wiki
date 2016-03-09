@@ -16,3 +16,5 @@
 | Enter & Exit shootmode        | ShootMode     | Left Ctrl                 | Button 4                 |
 | Pause                         | Start         | P                         | Button 7                 |
 | Select                        | Back          | Tab                       | Button 6                 |
+
+To know the name of each button on the different operating systems, visit the following page: [Xbox360Controller](http://wiki.unity3d.com/index.php?title=Xbox360Controller)
