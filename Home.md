@@ -9,3 +9,5 @@ Particle system;
 http://catlikecoding.com/unity/tutorials/graphs/
 
 2D game tutorial: https://www.youtube.com/watch?v=cL9iHR1JxcE&index=1&list=PLt_Y3Hw1v3QSFdh-evJbfkxCK_bjUD37n&ab_channel=3DBuzz
+
+[Maori misc](https://github.com/MaturuturuStudios/Drop/wiki/Notas-sobre-el-Maori)
