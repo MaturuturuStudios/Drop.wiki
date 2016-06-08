@@ -11,10 +11,10 @@
 | Camera Horizontal movement    | CamHorizontal | Right & Left arrow        | Right stick horizontal   |
 | Camera Vertical movement      | CamVertical   | Top & down arrow          | Right stick vertical     |
 | Jump                          | Jump          | Space                     | Button 0                 |
-| Sluice                        | Sluice        | Alt Gr                    | Button 1                 |
+| Irrigate                      | Irrigate      | Alt Gr & C                | Button 1                 |
 | Do an action                  | Action        | Right Ctrl & F            | Button 2                 |
 | Enter & Exit shootmode        | ShootMode     | Left Ctrl & X             | Button 3                 |
-| Pause                         | Start         | P                         | Button 7                 |
+| Pause                         | Start         | Escape                    | Button 7                 |
 | Select                        | Back          | Tab                       | Button 6                 |
 
 To know the name of each button on the different operating systems, visit the following page: [Xbox360Controller](http://wiki.unity3d.com/index.php?title=Xbox360Controller)
